@@ -9,6 +9,7 @@ The Hub brings six related sites and story experiences together. The Eccentric C
 The connected story arcs are:
 
 - **The Online Eccentric** — Aster's early years and the experiences that shape who he becomes.
+- **The Online Eccentric 2** — Siera's childhood and past, before she meets Aster.
 - **The Eccentric Nomad** — Aster meets Siera Quill, his counterpart, and they build a deep bond.
 - **The Eccentric Nomads** — the two heroes journey through the universe seeking answers about their past while healing people, entities, worlds, and systems in their own ways.
 - **The Eccentric Legacy** — after the second Nomads story, Aster and Siera settle down to raise a family. Siera is six months pregnant with their daughter, and they have adopted a gifted five-year-old boy rescued from the Ashton Choir. On a mountainous planet three times the size of Earth, new trouble forces them to prepare the children while uncovering the truth of their own childhoods.
