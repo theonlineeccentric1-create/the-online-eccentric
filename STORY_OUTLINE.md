@@ -1,6 +1,6 @@
 # Eccentric Hub: 12-Chapter Story-Year Outlines
 
-These are first-draft story frameworks for the six Shopify sites: 12 chapters per site, with each arc covering roughly one in-world year. Once rollout begins, release one new chapter from each site per month—six chapters monthly—for 12 months. Chapters are narrative beats rather than fixed calendar months. Treat the outlines as adjustable planning material, not locked canon. In particular, reconcile the two Eccentric Nomad outlines with the substantial work already completed on those sites. Keep the final identity truth and full six-site convergence unrevealed until the larger saga is nearly complete.
+These are first-draft story frameworks for the six Shopify sites: 12 chapters per site, with each arc covering roughly one in-world year. Once rollout begins, release one new chapter from each site every month—six chapters monthly—and continue this cadence into the future. The first 12 chapters on each site form that site’s initial one-year storyline. Chapters are narrative beats rather than fixed calendar months. Treat the outlines as adjustable planning material, not locked canon. In particular, reconcile the two Eccentric Nomad outlines with the substantial work already completed on those sites. Keep the final identity truth and full six-site convergence unrevealed until the larger saga is nearly complete.
 
 ## 1. The Online Eccentric — Aster's early years
 
