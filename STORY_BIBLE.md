@@ -26,7 +26,12 @@ A shared reference for developing the six connected stories with the author and 
 
 ## Existing Nomad-site draft material to reconcile
 
-The **Meridian Files / Silent Meridian** story belongs to **Nomad 2**, where Aster and Siera continue their shared journey and uncover the larger mystery of their past. Its linked chapters proceed in this approved order: **The Signal**, **The Cartographer**, **The Map That Lied**, and **The Exit**. The arc follows an impossible map to an observatory on Meridia, where a signal and breach open a route into the Silent Meridian.
+The **Meridian Files / Silent Meridian** story belongs to **Nomad 2**, where Aster and Siera continue their shared journey and uncover the larger mystery of their past. Its linked chapters proceed in this approved order:
+
+1. **The Signal** — An impossible map leads them to Meridia's ruined observatory, where a signal stirs the breach.
+2. **The Cartographer** — Siera traces a route through the shifting map while Aster holds the breach so they can investigate.
+3. **The Map That Lied** — The impossible route reveals a hidden passage and hints at a deeper truth without disclosing their final identities.
+4. **The Exit** — They use the route to leave the observatory, carrying the mystery into their continuing journey.
 
 Resolved continuity facts:
 
@@ -34,11 +39,7 @@ Resolved continuity facts:
 - Aster is male and uses **he/him** pronouns.
 - Aster is the boy who stowed away and fled Meridia in Siera's childhood story.
 
-Draft material still to reconcile with the Nomad 2 storefront:
-
-- The existing Nomad theme repository contains a different chapter order and some draft prose. Use the approved sequence above when incorporating those materials; do not treat conflicting copy as canon.
-
-Do not silently rewrite established material to resolve these differences; confirm the intended canon with the author first.
+Use this approved sequence when aligning Nomad 2 storefront copy. If older draft copy conflicts with it, update the draft copy rather than changing the approved order.
 
 ## Story-development worksheet
 

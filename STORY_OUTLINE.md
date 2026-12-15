@@ -49,7 +49,14 @@ These are first-draft story frameworks for the six Shopify sites: 12 chapters pe
 
 ## 4. The Eccentric Nomad 2 — Their shared journey
 
-**Meridian placement:** Nomad 2 owns the Meridian Files / Silent Meridian thread. The impossible map, the Meridia observatory, the breach, and the route toward the answer are developments in this shared journey, not relics of Nomad 1. Its linked chapter sequence is **The Signal → The Cartographer → The Map That Lied → The Exit**, in that order.
+**Meridian placement:** Nomad 2 owns the Meridian Files / Silent Meridian thread. The impossible map, the Meridia observatory, the breach, and the route toward the answer are developments in this shared journey, not relics of Nomad 1. This linked arc runs in the following order:
+
+1. **The Signal** — An impossible map draws Aster and Siera to Meridia's ruined observatory, where a signal stirs a breach.
+2. **The Cartographer** — Siera traces the shifting route as Aster holds the breach so they can investigate.
+3. **The Map That Lied** — The route that seemed false reveals a hidden passage and a clue, while the final identity truth stays concealed.
+4. **The Exit** — They escape the observatory by following the route and take the unresolved mystery with them.
+
+These are connected beats within the wider Nomad 2 journey, not a replacement for its full 12-chapter story-year outline.
 
 1. **Questions worth pursuing** — Aster and Siera decide which parts of their shared past they need to understand next.
 2. **A wider universe** — Their search takes them to a new place whose people or systems need help.
