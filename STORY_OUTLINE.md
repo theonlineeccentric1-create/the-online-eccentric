@@ -49,6 +49,8 @@ These are first-draft story frameworks for the six Shopify sites: 12 chapters pe
 
 ## 4. The Eccentric Nomad 2 — Their shared journey
 
+**Meridian placement:** Nomad 2 owns the Meridian Files / Silent Meridian thread. The impossible map, the Meridia observatory, the breach, and the route toward the answer are developments in this shared journey, not relics of Nomad 1.
+
 1. **Questions worth pursuing** — Aster and Siera decide which parts of their shared past they need to understand next.
 2. **A wider universe** — Their search takes them to a new place whose people or systems need help.
 3. **Two ways of helping** — Each approaches the local problem in their own style; progress comes when those styles work together.

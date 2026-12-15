@@ -16,6 +16,9 @@ A shared reference for developing the six connected stories with the author and 
 ## Working chronology
 
 1. Aster's and Siera's childhood stories unfold before they meet; their exact relative timing is still to be set.
+   - Aster is the young boy at Meridia who flees the port and loses his memory of the event.
+   - Siera is the girl at Meridia who also flees the port and remembers the loss differently.
+   - This childhood connection is a clue, not an immediate reveal in the childhood storefronts.
 2. Nomad 1 brings them together and develops their bond.
 3. Nomad 2 follows their shared journey for answers and healing; they choose to settle and raise a family by its end.
 4. Legacy begins with the family settled, Siera six months pregnant, and their adopted son aged five.
@@ -23,14 +26,17 @@ A shared reference for developing the six connected stories with the author and 
 
 ## Existing Nomad-site draft material to reconcile
 
-The `The-Eccentric-Nomad` repository already contains a **Meridian Files / Silent Meridian** story direction. Existing chapter materials mention an impossible map, an observatory on Meridia, a breach or portal, and the chapter-title ideas **The Signal**, **The Cartographer**, **The Map That Lied**, and **The Exit**. These are useful draft seeds, but their exact place in Nomad 1 or Nomad 2 has not yet been confirmed.
+The `The-Eccentric-Nomad` repository already contains a **Meridian Files / Silent Meridian** story direction. Existing chapter materials mention an impossible map, an observatory on Meridia, a breach or portal, and the chapter-title ideas **The Signal**, **The Cartographer**, **The Map That Lied**, and **The Exit**. These draft seeds are confirmed for **Nomad 2**, where Aster and Siera continue their shared journey and uncover the larger mystery of their past.
 
-Before treating those materials as canon, resolve these continuity conflicts with the team:
+Resolved continuity facts:
 
-- The user-established spelling is **Siera Quill**; existing Nomad files use both **Seria** and **Sierra**.
-- Existing draft prose refers to Aster with feminine pronouns and describes both characters as women; align Aster's characterization and pronouns with the author's canon before revising or publishing those chapters.
-- The chapter guide starts with **The Map That Lied**, while another template lists **The Signal**, **The Cartographer**, **The Map That Lied**, and **The Exit** in a different order.
-- Confirm whether the Meridian Files and Silent Meridian concepts belong to Nomad 1, Nomad 2, or a different story thread.
+- The canonical spelling is **Siera Quill** across the Hub.
+- Aster is male and uses **he/him** pronouns.
+- Aster is the boy who stowed away and fled Meridia in Siera's childhood story.
+
+Draft decision still requiring author approval:
+
+- Choose and document the final chapter order among **The Signal**, **The Cartographer**, **The Map That Lied**, and **The Exit** before those pages are promoted from draft to canon.
 
 Do not silently rewrite established material to resolve these differences; confirm the intended canon with the author first.
 
