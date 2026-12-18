@@ -1,0 +1,113 @@
+<section class="artifacts" id="artifacts"><div class="wrap">
+<p class="label">{{ section.settings.label }}</p><h2>{{ section.settings.heading }}</h2><p class="sub">{{ section.settings.sub }}</p>
+<div class="cards">
+{%- for block in section.blocks -%}
+{%- assign p = block.settings.product -%}
+<article class="card" {{ block.shopify_attributes }}>
+ {%- if p != blank and p.featured_image -%}{{ p.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}
+ <h3>{% if p != blank %}{{ p.title }}{% else %}{{ block.settings.title }}{% endif %}</h3>
+ <p>{{ block.settings.text }}</p>
+ {%- if p != blank -%}<p class="pp">{{ p.price | money }}</p>
+  {%- if p.available -%}
+  {%- form 'product', p -%}<input type="hidden" name="id" value="{{ p.selected_or_first_available_variant.id }}"><button class="btn" type="submit">Add to cart</button>{%- endform -%}
+  {%- else -%}<p class="fine">Sold out</p>{%- endif -%}
+  <a class="cl" href="{{ p.url }}" aria-label="{{ p.title | escape }}"></a>
+ {%- else -%}<p class="fine">Product not linked yet</p>{%- endif -%}
+ <span class="tag">{{ block.settings.tag }}</span>
+</article>
+{%- endfor -%}
+</div></div></section>
+{% schema %}
+{
+ "name": "Siera: Artifact archive",
+ "settings": [
+  {
+   "type": "text",
+   "id": "label",
+   "label": "Label",
+   "default": "Artifact Archive"
+  },
+  {
+   "type": "text",
+   "id": "heading",
+   "label": "Heading",
+   "default": "Objects from the story, made real."
+  },
+  {
+   "type": "textarea",
+   "id": "sub",
+   "label": "Intro",
+   "default": "Each product ties to something Siera carries or remembers."
+  }
+ ],
+ "blocks": [
+  {
+   "type": "artifact",
+   "name": "Artifact",
+   "settings": [
+    {
+     "type": "product",
+     "id": "product",
+     "label": "Linked product",
+     "info": "Pick the Shopify product for this artifact. Price and link come from it."
+    },
+    {
+     "type": "text",
+     "id": "title",
+     "label": "Title (used if no product)"
+    },
+    {
+     "type": "text",
+     "id": "text",
+     "label": "Story description"
+    },
+    {
+     "type": "text",
+     "id": "tag",
+     "label": "Story tag"
+    }
+   ]
+  }
+ ],
+ "max_blocks": 12,
+ "presets": [
+  {
+   "name": "Siera: Artifact archive",
+   "blocks": [
+    {
+     "type": "artifact",
+     "settings": {
+      "title": "The Quill Compass",
+      "text": "Her father's brass compass. It never points north.",
+      "tag": "Story artifact \u00b7 Ch. 4"
+     }
+    },
+    {
+     "type": "artifact",
+     "settings": {
+      "title": "The Captain's Star Chart",
+      "text": "A print of the maps that named the known universe.",
+      "tag": "Story artifact \u00b7 Prologue"
+     }
+    },
+    {
+     "type": "artifact",
+     "settings": {
+      "title": "Quill's Patchwork Coat",
+      "text": "An oversized, mended coat. Sleeves rolled twice.",
+      "tag": "Story artifact \u00b7 Ch. 1"
+     }
+    },
+    {
+     "type": "artifact",
+     "settings": {
+      "title": "Fragment of Meridia",
+      "text": "A piece of a world she cannot remember. Handle with care.",
+      "tag": "Hidden clue \u00b7 Cafe"
+     }
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

@@ -1,0 +1,3 @@
+<div class="pg"><h1>{{ collection.title }}</h1><div class="rte">{{ collection.description }}</div>
+<div class="pcols">{%- for product in collection.products -%}<article class="card">{% if product.featured_image %}{{ product.featured_image | image_url: width: 500 | image_tag: loading: 'lazy' }}{% endif %}<h3>{{ product.title }}</h3><p class="pp">{{ product.price | money }}</p><a class="cl" href="{{ product.url }}" aria-label="{{ product.title | escape }}"></a></article>{%- endfor -%}</div>
+</div>

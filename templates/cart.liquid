@@ -1,0 +1,5 @@
+<div class="pg"><h1>Your cart</h1>
+{%- if cart.item_count == 0 -%}<p>Your cart is empty. <a href="{{ routes.root_url }}#artifacts">Browse the Artifact Archive</a>.</p>
+{%- else -%}<form action="{{ routes.cart_url }}" method="post">
+{%- for item in cart.items -%}<p>{{ item.product.title }}{% unless item.variant.title contains 'Default' %} ({{ item.variant.title }}){% endunless %} × <input type="number" name="updates[]" value="{{ item.quantity }}" min="0" style="width:4rem" aria-label="Quantity"> — {{ item.final_line_price | money }}</p>{%- endfor -%}
+<p><b>Total: {{ cart.total_price | money }}</b></p><button class="btn" type="submit" name="update">Update</button> <button class="btn" type="submit" name="checkout">Check out</button></form>{%- endif -%}</div>

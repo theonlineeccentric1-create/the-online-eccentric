@@ -1,0 +1,43 @@
+{%- assign L = section.settings.layout -%}
+{%- capture img -%}
+{%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'lazy', alt: section.settings.alt }}
+{%- elsif section.settings.fallback_asset != blank -%}<img loading="lazy" src="{{ section.settings.fallback_asset | asset_url }}" alt="{{ section.settings.alt | escape }}">{%- endif -%}
+{%- endcapture -%}
+{%- capture body -%}
+<div class="text reveal {% if L == 'cinematic' %}on-image{% endif %}">
+  <p class="label">{{ section.settings.label }}</p>
+  <h2>{{ section.settings.heading }}</h2>
+  {{ section.settings.body }}
+  {%- if section.settings.pull != blank -%}<p class="pull">{{ section.settings.pull }}</p>{%- endif -%}
+  {%- if section.settings.draft_note != blank -%}<p class="note">{{ section.settings.draft_note }}</p>{%- endif -%}
+</div>
+{%- endcapture -%}
+{%- if L == 'cinematic' -%}
+<section class="scene cinematic">{{ img | replace: '<img ', '<img class="bg par" ' }}<div class="shade"></div>{{ body }}</section>
+{%- elsif L == 'center' -%}
+<section class="scene center">{{ body }}</section>
+{%- elsif L == 'wide' -%}
+<section class="scene"><figure class="wide reveal">{{ img }}</figure>{{ body }}</section>
+{%- elsif L == 'image_left' -%}
+<section class="scene split rev"><figure class="wide reveal">{{ img }}</figure>{{ body }}</section>
+{%- else -%}
+<section class="scene split">{{ body }}<figure class="tall reveal">{{ img }}</figure></section>
+{%- endif -%}
+{% schema %}
+{"name":"Siera: Story scene","settings":[
+{"type":"select","id":"layout","label":"Layout","default":"image_right","options":[
+{"value":"image_right","label":"Text left, tall image right"},
+{"value":"image_left","label":"Image left, text right"},
+{"value":"wide","label":"Wide image above text"},
+{"value":"cinematic","label":"Full-bleed image behind text"},
+{"value":"center","label":"Centered text only"}]},
+{"type":"image_picker","id":"image","label":"Image"},
+{"type":"text","id":"fallback_asset","label":"Bundled art file (hero.jpg, captain.jpg, siera.jpg, meridia.jpg, spaceport.jpg)","info":"Used when no image is picked."},
+{"type":"text","id":"alt","label":"Image alt text"},
+{"type":"text","id":"label","label":"Chapter label"},
+{"type":"text","id":"heading","label":"Heading"},
+{"type":"richtext","id":"body","label":"Story text"},
+{"type":"text","id":"pull","label":"Pull quote"},
+{"type":"text","id":"draft_note","label":"Draft note (shown boxed; clear when approved)"}],
+"presets":[{"name":"Siera: Story scene"}]}
+{% endschema %}

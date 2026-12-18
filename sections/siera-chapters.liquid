@@ -1,0 +1,169 @@
+<section class="chapters" id="chapters"><div class="wrap">
+<p class="label">{{ section.settings.label }}</p><h2>{{ section.settings.heading }}</h2><p class="sub">{{ section.settings.sub }}</p>
+<ol class="grid">
+{%- for block in section.blocks -%}
+<li class="{% if block.settings.open %}open{% else %}lock{% endif %}" {{ block.shopify_attributes }}>
+<span class="n">CH {{ forloop.index | prepend: '00' | slice: -2, 2 }}</span>
+<h3>{% if block.settings.open and block.settings.url != blank %}<a href="{{ block.settings.url }}">{{ block.settings.title }}</a>{% else %}{{ block.settings.title }}{% endif %}</h3>
+<p>{{ block.settings.summary }}</p>
+<span class="st">{% if block.settings.open %}Open to all readers{% else %}Unlocks monthly{% endif %}</span></li>
+{%- endfor -%}
+</ol></div></section>
+{% schema %}
+{
+ "name": "Siera: Chapter grid",
+ "settings": [
+  {
+   "type": "text",
+   "id": "label",
+   "label": "Label",
+   "default": "The Twelve Chapters"
+  },
+  {
+   "type": "text",
+   "id": "heading",
+   "label": "Heading",
+   "default": "One year of story. One new chapter every month."
+  },
+  {
+   "type": "textarea",
+   "id": "sub",
+   "label": "Intro",
+   "default": "Chapters 1 to 4 are open to every reader. The rest unlock as they are released, and some rooms open only to members."
+  }
+ ],
+ "blocks": [
+  {
+   "type": "chapter",
+   "name": "Chapter",
+   "settings": [
+    {
+     "type": "text",
+     "id": "title",
+     "label": "Title"
+    },
+    {
+     "type": "textarea",
+     "id": "summary",
+     "label": "Summary"
+    },
+    {
+     "type": "checkbox",
+     "id": "open",
+     "label": "Released",
+     "default": false
+    },
+    {
+     "type": "url",
+     "id": "url",
+     "label": "Link when released"
+    }
+   ]
+  }
+ ],
+ "max_blocks": 24,
+ "presets": [
+  {
+   "name": "Siera: Chapter grid",
+   "blocks": [
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "Siera Before Aster",
+      "summary": "Introduce Siera\u2019s childhood and the people who matter to her.",
+      "open": true
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "Her Own Point of View",
+      "summary": "How Siera reads people and situations in a style that is distinctly hers.",
+      "open": true
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "A Childhood Question",
+      "summary": "An early event leaves a question no one fully answers.",
+      "open": true
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "Learning Her Strengths",
+      "summary": "She finds a practice that lets her meet challenges on her own terms.",
+      "open": true
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "A Bond Under Strain",
+      "summary": "A friendship is tested by a misunderstanding.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "What She Protects",
+      "summary": "She takes a stand for someone she cares about.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "An Unexpected Setback",
+      "summary": "A change disrupts her sense of stability.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "A Clue in the Ordinary",
+      "summary": "An everyday object carries a detail she cannot yet place.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "Finding Her Footing",
+      "summary": "She turns a hard experience into self-knowledge.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "A Choice of Her Own",
+      "summary": "An independent decision about who she will become.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "A Past Still Unfinished",
+      "summary": "A meaningful answer arrives. Others stay hidden.",
+      "open": false
+     }
+    },
+    {
+     "type": "chapter",
+     "settings": {
+      "title": "Before Their Paths Cross",
+      "summary": "The year closes with Siera ready for change.",
+      "open": false
+     }
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

@@ -1,0 +1,24 @@
+<footer>
+  <p><b>{{ section.settings.title }}</b></p>
+  <nav aria-label="Hub sites">
+    {%- for block in section.blocks -%}<a href="{{ block.settings.url }}" {% if block.settings.current %}aria-current="page"{% endif %} {{ block.shopify_attributes }}>{{ block.settings.label }}</a>{%- endfor -%}
+  </nav>
+  <p class="fine">{{ section.settings.note }}</p>
+</footer>
+{% schema %}
+{"name":"Footer / Hub links","settings":[
+{"type":"text","id":"title","label":"Title","default":"The Eccentric Hub"},
+{"type":"text","id":"note","label":"Footer note","default":"Stories continue monthly across all six sites."}],
+"blocks":[{"type":"link","name":"Hub link","settings":[
+{"type":"text","id":"label","label":"Label","default":"Link"},
+{"type":"url","id":"url","label":"URL"},
+{"type":"checkbox","id":"current","label":"This site","default":false}]}],
+"max_blocks":8,
+"default":{"blocks":[
+{"type":"link","settings":{"label":"Aster's Childhood","url":"https://theonlineeccentric1.myshopify.com"}},
+{"type":"link","settings":{"label":"Siera's Childhood","url":"https://theonlineeccentric2.myshopify.com","current":true}},
+{"type":"link","settings":{"label":"The Eccentric Nomad","url":"https://theeccentricnomad.myshopify.com"}},
+{"type":"link","settings":{"label":"The Eccentric Nomads","url":"https://theeccentricnomads.myshopify.com"}},
+{"type":"link","settings":{"label":"Legacy","url":"https://theeccentricnomadslegacy.myshopify.com"}},
+{"type":"link","settings":{"label":"The Eccentric Cafe","url":"https://theeccentriccafe.myshopify.com"}}]}}
+{% endschema %}

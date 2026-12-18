@@ -1,0 +1,7 @@
+[{"name":"theme_info","theme_name":"Eccentric Siera","theme_version":"1.0.0","theme_author":"The Online Eccentric","theme_documentation_url":"https://github.com/theonlineeccentric1-create/the-online-eccentric","theme_support_url":"https://github.com/theonlineeccentric1-create/the-online-eccentric/issues"},
+{"name":"Colors","settings":[
+{"type":"color","id":"color_bg","label":"Background","default":"#0b0e1d"},
+{"type":"color","id":"color_ink","label":"Text","default":"#efe6d2"},
+{"type":"color","id":"color_accent","label":"Accent (ember)","default":"#ff7a3c"},
+{"type":"color","id":"color_accent2","label":"Accent (brass)","default":"#d9a35b"}]},
+{"name":"SEO","settings":[{"type":"textarea","id":"default_description","label":"Default meta description","default":"The childhood of Siera Quill, daughter of the greatest space pirate the universe ever produced, before she meets Aster Veyl."}]}]

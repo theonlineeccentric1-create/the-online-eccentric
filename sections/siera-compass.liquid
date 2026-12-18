@@ -1,0 +1,111 @@
+<section class="compassSec" id="compass">
+  <div class="inner">
+    <div class="text reveal">
+      <p class="label">{{ section.settings.label }}</p>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.intro }}</p>
+      <div class="frag" id="frag" aria-live="polite"><p class="mono">BEARING —</p><p class="ft">Choose a direction on the compass.</p></div>
+    </div>
+    <div class="dial reveal">
+      <svg viewBox="0 0 300 300" role="group" aria-label="Compass with four bearings">
+        <circle cx="150" cy="150" r="140" class="ring"/><circle cx="150" cy="150" r="118" class="ring2"/><g id="ticks"></g>
+        <g id="needle2"><path d="M150 40 L162 150 L150 164 L138 150Z" fill="#ff7a3c"/><path d="M150 260 L162 150 L150 136 L138 150Z" fill="#e9dcc0" opacity=".75"/></g>
+        <circle cx="150" cy="150" r="6" fill="#0b0e1d" stroke="#d9a35b" stroke-width="2"/>
+      </svg>
+      {%- assign pos = 'n,e,s,w' | split: ',' -%}
+      {%- for block in section.blocks limit: 4 -%}
+      <button class="b {{ pos[forloop.index0] }}" data-title="{{ block.settings.bearing | escape }}" data-text="{{ block.settings.memory | escape }}" {{ block.shopify_attributes }}>{{ block.settings.name }}</button>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+ "name": "Siera: Compass",
+ "settings": [
+  {
+   "type": "text",
+   "id": "label",
+   "label": "Label",
+   "default": "Interactive \u00b7 Read the Compass"
+  },
+  {
+   "type": "text",
+   "id": "heading",
+   "label": "Heading",
+   "default": "Her father's compass doesn't point north."
+  },
+  {
+   "type": "text",
+   "id": "intro",
+   "label": "Intro",
+   "default": "Select a bearing to open a memory Siera is only half sure she has."
+  }
+ ],
+ "blocks": [
+  {
+   "type": "bearing",
+   "name": "Bearing (N, E, S, W in order)",
+   "settings": [
+    {
+     "type": "text",
+     "id": "name",
+     "label": "Button",
+     "default": "Charts"
+    },
+    {
+     "type": "text",
+     "id": "bearing",
+     "label": "Bearing heading",
+     "default": "BEARING 000 // CHARTS"
+    },
+    {
+     "type": "textarea",
+     "id": "memory",
+     "label": "Memory text"
+    }
+   ]
+  }
+ ],
+ "max_blocks": 4,
+ "presets": [
+  {
+   "name": "Siera: Compass",
+   "blocks": [
+    {
+     "type": "bearing",
+     "settings": {
+      "name": "Charts",
+      "bearing": "BEARING 000 // CHARTS",
+      "memory": "Her father drew maps the way other men prayed. She remembers the smell of ink and hot metal, and his finger tracing a line across a blank page: \"Nobody owns a place until someone is brave enough to write it down.\""
+     }
+    },
+    {
+     "type": "bearing",
+     "settings": {
+      "name": "Fire",
+      "bearing": "BEARING 090 // FIRE",
+      "memory": "Somewhere in her memory there is a light so bright it turned the whole sky white. She has always told people it was a dream. She has never been able to say why her hands go cold at the sight of a burning horizon."
+     }
+    },
+    {
+     "type": "bearing",
+     "settings": {
+      "name": "Helping",
+      "bearing": "BEARING 180 // HELPING",
+      "memory": "A stranger limping off a freighter, a hungry child at a market stall. Siera does not decide to help. Her feet are already moving. Whoever taught her that, she cannot name."
+     }
+    },
+    {
+     "type": "bearing",
+     "settings": {
+      "name": "Silence",
+      "bearing": "BEARING 270 // SILENCE",
+      "memory": "Whenever travellers mention a world called Meridia, the room seems to go quiet and she cannot say why. It feels like a word on the tip of her tongue, in a language she once spoke."
+     }
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

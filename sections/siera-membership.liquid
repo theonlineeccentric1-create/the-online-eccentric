@@ -1,0 +1,126 @@
+<section class="member" id="membership"><div class="wrap">
+<p class="label">{{ section.settings.label }}</p><h2>{{ section.settings.heading }}</h2><p class="sub">{{ section.settings.sub }}</p>
+<div class="tiers">{%- for block in section.blocks -%}<div class="tier" {{ block.shopify_attributes }}><h3>{{ block.settings.name }}</h3><p class="pr">{{ block.settings.price }}</p><p>{{ block.settings.audience }}</p>{% if block.settings.url != blank %}<a class="btn" href="{{ block.settings.url }}">Choose</a>{% endif %}</div>{%- endfor -%}</div>
+<a class="btn" href="{{ section.settings.cta_url }}" rel="noopener">{{ section.settings.cta }}</a>
+</div></section>
+{% schema %}
+{
+ "name": "Siera: Membership",
+ "settings": [
+  {
+   "type": "text",
+   "id": "label",
+   "label": "Label",
+   "default": "Membership"
+  },
+  {
+   "type": "text",
+   "id": "heading",
+   "label": "Heading",
+   "default": "One membership. Every site. The Cafe at the center."
+  },
+  {
+   "type": "textarea",
+   "id": "sub",
+   "label": "Intro",
+   "default": "Checkout and access are handled by the Eccentric Cafe, so your membership works across all six sites."
+  },
+  {
+   "type": "text",
+   "id": "cta",
+   "label": "Button label",
+   "default": "Enter the Eccentric Cafe"
+  },
+  {
+   "type": "url",
+   "id": "cta_url",
+   "label": "Button link",
+   "default": "https://theeccentriccafe.myshopify.com"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "tier",
+   "name": "Tier",
+   "settings": [
+    {
+     "type": "text",
+     "id": "name",
+     "label": "Name"
+    },
+    {
+     "type": "text",
+     "id": "price",
+     "label": "Price"
+    },
+    {
+     "type": "text",
+     "id": "audience",
+     "label": "Audience"
+    },
+    {
+     "type": "url",
+     "id": "url",
+     "label": "Tier link (optional)"
+    }
+   ]
+  }
+ ],
+ "max_blocks": 8,
+ "presets": [
+  {
+   "name": "Siera: Membership",
+   "blocks": [
+    {
+     "type": "tier",
+     "settings": {
+      "name": "The Eccentric Traveller",
+      "price": "Free",
+      "audience": "All ages"
+     }
+    },
+    {
+     "type": "tier",
+     "settings": {
+      "name": "The Eccentric Wanderer",
+      "price": "$9.99/mo",
+      "audience": "All ages"
+     }
+    },
+    {
+     "type": "tier",
+     "settings": {
+      "name": "Student Collaborator",
+      "price": "$15.99/mo",
+      "audience": "18 and under"
+     }
+    },
+    {
+     "type": "tier",
+     "settings": {
+      "name": "Wise Collaborator",
+      "price": "$15.99/mo",
+      "audience": "19 and up"
+     }
+    },
+    {
+     "type": "tier",
+     "settings": {
+      "name": "Apprentice Creator",
+      "price": "$24.99/mo",
+      "audience": "18 and under"
+     }
+    },
+    {
+     "type": "tier",
+     "settings": {
+      "name": "Wizard Creator",
+      "price": "$29.99/mo",
+      "audience": "19 and up"
+     }
+    }
+   ]
+  }
+ ]
+}
+{% endschema %}

@@ -1,0 +1,55 @@
+<section class="next">
+  {%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 2000 | image_tag: class: 'bg', loading: 'lazy', alt: '' }}{%- else -%}<img class="bg" loading="lazy" src="{{ 'spaceport.jpg' | asset_url }}" alt="">{%- endif -%}
+  <div class="shade"></div>
+  <div class="text">
+    <p class="label">{{ section.settings.label }}</p><h2>{{ section.settings.heading }}</h2><p>{{ section.settings.text }}</p>
+    <a class="btn" href="{{ section.settings.url }}" rel="noopener">{{ section.settings.cta }}</a>
+  </div>
+</section>
+{% schema %}
+{
+ "name": "Siera: Next in saga",
+ "settings": [
+  {
+   "type": "image_picker",
+   "id": "image",
+   "label": "Background"
+  },
+  {
+   "type": "text",
+   "id": "label",
+   "label": "Label",
+   "default": "Next in the saga"
+  },
+  {
+   "type": "text",
+   "id": "heading",
+   "label": "Heading",
+   "default": "Somewhere in that crowd, a boy was running too."
+  },
+  {
+   "type": "textarea",
+   "id": "text",
+   "label": "Text",
+   "default": "Their paths would cross again. The second meeting would change both their lives forever."
+  },
+  {
+   "type": "text",
+   "id": "cta",
+   "label": "Button",
+   "default": "Continue to The Eccentric Nomad"
+  },
+  {
+   "type": "url",
+   "id": "url",
+   "label": "Link",
+   "default": "https://theeccentricnomad.myshopify.com"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Siera: Next in saga"
+  }
+ ]
+}
+{% endschema %}

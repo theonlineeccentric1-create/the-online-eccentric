@@ -1,0 +1,26 @@
+<section class="hero" id="top">
+  {%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 2400 | image_tag: class: 'bg', alt: section.settings.alt, loading: 'eager', fetchpriority: 'high' }}
+  {%- else -%}<img class="bg" src="{{ 'hero.jpg' | asset_url }}" alt="{{ section.settings.alt | escape }}" fetchpriority="high">{%- endif -%}
+  <div class="shade"></div>
+  <div class="hero-in">
+    <p class="kicker">{{ section.settings.kicker }}</p>
+    <h1>{{ section.settings.title }}<span>{{ section.settings.subtitle }}</span></h1>
+    <p class="lede">{{ section.settings.lede }}</p>
+    <a class="btn" href="{{ section.settings.cta_url | default: '#story' }}">{{ section.settings.cta }}</a>
+  </div>
+  <svg class="needle" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/><g id="nd"><path d="M50 10 L56 50 L50 56 L44 50Z" fill="#ff7a3c"/><path d="M50 90 L56 50 L50 44 L44 50Z" fill="#e9dcc0" opacity=".8"/></g><circle cx="50" cy="50" r="3" fill="#0b0e1d"/></svg>
+  <p class="scrollcue">Scroll</p>
+</section>
+<div id="story"></div>
+{% schema %}
+{"name":"Siera: Hero","settings":[
+{"type":"image_picker","id":"image","label":"Background image (falls back to bundled art)"},
+{"type":"text","id":"alt","label":"Image alt text","default":"A brass compass drifting in space, its needle pointing toward a burning, cracked planet."},
+{"type":"text","id":"kicker","label":"Kicker","default":"The Eccentric Hub · Story Two of Six"},
+{"type":"text","id":"title","label":"Title","default":"Siera Quill"},
+{"type":"text","id":"subtitle","label":"Subtitle","default":"The Missing Years"},
+{"type":"textarea","id":"lede","label":"Intro","default":"Before the road, before the Nomad, before Aster Veyl, there was a girl, a compass, and a father the whole universe was afraid of."},
+{"type":"text","id":"cta","label":"Button label","default":"Begin the story"},
+{"type":"url","id":"cta_url","label":"Button link"}],
+"presets":[{"name":"Siera: Hero"}]}
+{% endschema %}

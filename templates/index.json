@@ -1,0 +1,347 @@
+{
+ "sections": {
+  "hero": {
+   "type": "siera-hero",
+   "settings": {}
+  },
+  "s0": {
+   "type": "siera-scene",
+   "settings": {
+    "layout": "wide",
+    "fallback_asset": "captain.jpg",
+    "alt": "Captain Quill at the helm of a patchwork starship, star maps glowing around him.",
+    "label": "Prologue \u00b7 The Man Who Drew the Sky",
+    "heading": "The greatest space pirate the universe ever produced.",
+    "body": "<p>Every spacer knew the name. Captain Quill took what he wanted from the dark, and then he did something no pirate had ever bothered to do: he wrote it all down.</p><p>Most of the star systems and planets the universe now calls known were first mapped by his hand. Traders fear him. Smugglers use his charts. Nobody has ever managed to say which of those two things he would be prouder of.</p><p>He had a family of space gypsies, a ship held together by stubbornness, and a daughter who had inherited all of it.</p>"
+   }
+  },
+  "s1": {
+   "type": "siera-scene",
+   "settings": {
+    "layout": "image_right",
+    "fallback_asset": "siera.jpg",
+    "alt": "Young Siera Quill grinning on a ship's roof beneath the stars, a brass compass around her neck.",
+    "label": "Chapter 1 \u00b7 Siera Before Aster",
+    "heading": "A girl raised between stars.",
+    "body": "<p>Siera did not grow up in a house. She grew up in the spaces between destinations, among aunts who swore in six languages and cousins who could fly anything with a hull.</p><p>She was curious in the dangerous way. Locked hatches were an invitation. Warnings were a map to the interesting part. Her spirit was as fiery as her hair, and her father never once tried to put either out.</p>",
+    "draft_note": "Draft detail: Siera's family members and ship name are placeholders awaiting author approval."
+   }
+  },
+  "s2": {
+   "type": "siera-scene",
+   "settings": {
+    "layout": "cinematic",
+    "fallback_asset": "meridia.jpg",
+    "alt": "The planet Meridia burning below as a rift of blue-white light splits the sky and rescue ships flee.",
+    "label": "Chapter 2 \u00b7 The Last Day of Meridia",
+    "heading": "She was five years old.",
+    "body": "<p>Siera did not know the name of the world that was ending. She knew the sky had opened, that the adults had stopped speaking in sentences, and that her father was shouting at the ship to go back down.</p><p>Her family perished on Meridia. Captain Quill, in the final moments before the planet fell, acted faster than anyone thought possible. He saved every person he could reach.</p>",
+    "pull": "Among them was a small boy who had stowed away, silent and shaking, after watching everyone closest to him die."
+   }
+  },
+  "s3": {
+   "type": "siera-scene",
+   "settings": {
+    "layout": "image_left",
+    "fallback_asset": "spaceport.jpg",
+    "alt": "A small red-haired girl clutching a compass, alone among the crowds of a busy alien spaceport.",
+    "label": "Chapter 3 \u00b7 Two Children, One Spaceport",
+    "heading": "The ship landed. Two children ran.",
+    "body": "<p>At the first spaceport the ship reached, Captain Quill set down most of the survivors he had saved. In the noise, the boy fled the ship. He did not look back.</p><p>And in all the scurrying and confusion, nobody noticed that a little girl had slipped away too.</p><p>She never saw her father again. No one ever did. Captain Quill left that port and vanished from every chart he had ever drawn.</p>"
+   }
+  },
+  "s4": {
+   "type": "siera-scene",
+   "settings": {
+    "layout": "center",
+    "label": "Chapter 4 \u00b7 What She Kept",
+    "heading": "One old compass. A taste for the unknown.",
+    "body": "<p>Her father left her three things: an old brass compass, an appetite for places no one had named yet, and a spirit that burned as hot as her curiosity.</p><p>Siera held onto one more thing. She remembered what it felt like to help someone who needed it, and she never learned to walk past.</p>",
+    "pull": "She does not remember Meridia. But whenever someone speaks the name, something in her goes quiet and listens."
+   }
+  },
+  "compass": {
+   "type": "siera-compass",
+   "settings": {},
+   "blocks": {
+    "b0": {
+     "type": "bearing",
+     "settings": {
+      "name": "Charts",
+      "bearing": "BEARING 000 // CHARTS",
+      "memory": "Her father drew maps the way other men prayed. She remembers the smell of ink and hot metal, and his finger tracing a line across a blank page: \"Nobody owns a place until someone is brave enough to write it down.\""
+     }
+    },
+    "b1": {
+     "type": "bearing",
+     "settings": {
+      "name": "Fire",
+      "bearing": "BEARING 090 // FIRE",
+      "memory": "Somewhere in her memory there is a light so bright it turned the whole sky white. She has always told people it was a dream. She has never been able to say why her hands go cold at the sight of a burning horizon."
+     }
+    },
+    "b2": {
+     "type": "bearing",
+     "settings": {
+      "name": "Helping",
+      "bearing": "BEARING 180 // HELPING",
+      "memory": "A stranger limping off a freighter, a hungry child at a market stall. Siera does not decide to help. Her feet are already moving. Whoever taught her that, she cannot name."
+     }
+    },
+    "b3": {
+     "type": "bearing",
+     "settings": {
+      "name": "Silence",
+      "bearing": "BEARING 270 // SILENCE",
+      "memory": "Whenever travellers mention a world called Meridia, the room seems to go quiet and she cannot say why. It feels like a word on the tip of her tongue, in a language she once spoke."
+     }
+    }
+   },
+   "block_order": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ]
+  },
+  "chapters": {
+   "type": "siera-chapters",
+   "settings": {},
+   "blocks": {
+    "b0": {
+     "type": "chapter",
+     "settings": {
+      "title": "Siera Before Aster",
+      "summary": "Introduce Siera\u2019s childhood and the people who matter to her.",
+      "open": true
+     }
+    },
+    "b1": {
+     "type": "chapter",
+     "settings": {
+      "title": "Her Own Point of View",
+      "summary": "How Siera reads people and situations in a style that is distinctly hers.",
+      "open": true
+     }
+    },
+    "b2": {
+     "type": "chapter",
+     "settings": {
+      "title": "A Childhood Question",
+      "summary": "An early event leaves a question no one fully answers.",
+      "open": true
+     }
+    },
+    "b3": {
+     "type": "chapter",
+     "settings": {
+      "title": "Learning Her Strengths",
+      "summary": "She finds a practice that lets her meet challenges on her own terms.",
+      "open": true
+     }
+    },
+    "b4": {
+     "type": "chapter",
+     "settings": {
+      "title": "A Bond Under Strain",
+      "summary": "A friendship is tested by a misunderstanding.",
+      "open": false
+     }
+    },
+    "b5": {
+     "type": "chapter",
+     "settings": {
+      "title": "What She Protects",
+      "summary": "She takes a stand for someone she cares about.",
+      "open": false
+     }
+    },
+    "b6": {
+     "type": "chapter",
+     "settings": {
+      "title": "An Unexpected Setback",
+      "summary": "A change disrupts her sense of stability.",
+      "open": false
+     }
+    },
+    "b7": {
+     "type": "chapter",
+     "settings": {
+      "title": "A Clue in the Ordinary",
+      "summary": "An everyday object carries a detail she cannot yet place.",
+      "open": false
+     }
+    },
+    "b8": {
+     "type": "chapter",
+     "settings": {
+      "title": "Finding Her Footing",
+      "summary": "She turns a hard experience into self-knowledge.",
+      "open": false
+     }
+    },
+    "b9": {
+     "type": "chapter",
+     "settings": {
+      "title": "A Choice of Her Own",
+      "summary": "An independent decision about who she will become.",
+      "open": false
+     }
+    },
+    "b10": {
+     "type": "chapter",
+     "settings": {
+      "title": "A Past Still Unfinished",
+      "summary": "A meaningful answer arrives. Others stay hidden.",
+      "open": false
+     }
+    },
+    "b11": {
+     "type": "chapter",
+     "settings": {
+      "title": "Before Their Paths Cross",
+      "summary": "The year closes with Siera ready for change.",
+      "open": false
+     }
+    }
+   },
+   "block_order": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9",
+    "b10",
+    "b11"
+   ]
+  },
+  "artifacts": {
+   "type": "siera-artifacts",
+   "settings": {},
+   "blocks": {
+    "b0": {
+     "type": "artifact",
+     "settings": {
+      "title": "The Quill Compass",
+      "text": "Her father's brass compass. It never points north.",
+      "tag": "Story artifact \u00b7 Ch. 4"
+     }
+    },
+    "b1": {
+     "type": "artifact",
+     "settings": {
+      "title": "The Captain's Star Chart",
+      "text": "A print of the maps that named the known universe.",
+      "tag": "Story artifact \u00b7 Prologue"
+     }
+    },
+    "b2": {
+     "type": "artifact",
+     "settings": {
+      "title": "Quill's Patchwork Coat",
+      "text": "An oversized, mended coat. Sleeves rolled twice.",
+      "tag": "Story artifact \u00b7 Ch. 1"
+     }
+    },
+    "b3": {
+     "type": "artifact",
+     "settings": {
+      "title": "Fragment of Meridia",
+      "text": "A piece of a world she cannot remember. Handle with care.",
+      "tag": "Hidden clue \u00b7 Cafe"
+     }
+    }
+   },
+   "block_order": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ]
+  },
+  "membership": {
+   "type": "siera-membership",
+   "settings": {},
+   "blocks": {
+    "b0": {
+     "type": "tier",
+     "settings": {
+      "name": "The Eccentric Traveller",
+      "price": "Free",
+      "audience": "All ages"
+     }
+    },
+    "b1": {
+     "type": "tier",
+     "settings": {
+      "name": "The Eccentric Wanderer",
+      "price": "$9.99/mo",
+      "audience": "All ages"
+     }
+    },
+    "b2": {
+     "type": "tier",
+     "settings": {
+      "name": "Student Collaborator",
+      "price": "$15.99/mo",
+      "audience": "18 and under"
+     }
+    },
+    "b3": {
+     "type": "tier",
+     "settings": {
+      "name": "Wise Collaborator",
+      "price": "$15.99/mo",
+      "audience": "19 and up"
+     }
+    },
+    "b4": {
+     "type": "tier",
+     "settings": {
+      "name": "Apprentice Creator",
+      "price": "$24.99/mo",
+      "audience": "18 and under"
+     }
+    },
+    "b5": {
+     "type": "tier",
+     "settings": {
+      "name": "Wizard Creator",
+      "price": "$29.99/mo",
+      "audience": "19 and up"
+     }
+    }
+   },
+   "block_order": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+   ]
+  },
+  "next": {
+   "type": "siera-next",
+   "settings": {}
+  }
+ },
+ "order": [
+  "hero",
+  "s0",
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "compass",
+  "chapters",
+  "artifacts",
+  "membership",
+  "next"
+ ]
+}

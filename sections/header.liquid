@@ -1,0 +1,13 @@
+<header class="top">
+  <a class="brand" href="{{ routes.root_url }}">{{ section.settings.brand }} <b>{{ section.settings.brand_num }}</b></a>
+  <nav aria-label="Primary">
+    {%- for link in linklists[section.settings.menu].links -%}<a href="{{ link.url }}">{{ link.title }}</a>{%- endfor -%}
+    <a href="{{ routes.cart_url }}">Cart ({{ cart.item_count }})</a>
+  </nav>
+</header>
+{% schema %}
+{"name":"Header","settings":[
+{"type":"text","id":"brand","label":"Brand name","default":"The Online Eccentric"},
+{"type":"text","id":"brand_num","label":"Brand number","default":"2"},
+{"type":"link_list","id":"menu","label":"Menu","default":"main-menu"}]}
+{% endschema %}
